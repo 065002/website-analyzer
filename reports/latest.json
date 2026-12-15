@@ -3,14 +3,14 @@
     "meta": {
       "analysed_url": "https://example.com",
       "domain": "example.com",
-      "timestamp": "2026-12-07T22:12:49.424591Z",
+      "timestamp": "2026-12-15T05:47:00.695368Z",
       "overall_score": 20
     },
     "seo": {
       "url": "https://example.com",
       "final_url": "https://example.com/",
       "status_code": 200,
-      "load_time_seconds": 0.06,
+      "load_time_seconds": 0.061,
       "page_size_kb": 0.56,
       "title": "Example Domain",
       "title_length": 14,
@@ -47,17 +47,17 @@
       "powered_by": null,
       "content_type": "text/html; charset=utf-8",
       "raw_headers": {
-        "Date": "Mon, 07 Dec 2026 22:12:49 GMT",
+        "Date": "Tue, 15 Dec 2026 05:47:00 GMT",
         "Content-Type": "text/html; charset=utf-8",
         "Transfer-Encoding": "chunked",
         "Connection": "keep-alive",
         "Server": "cloudflare",
-        "last-modified": "Mon, 07 Dec 2026 17:30:03 GMT",
+        "last-modified": "Sat, 12 Dec 2026 13:58:34 GMT",
         "allow": "GET, HEAD",
-        "Age": "678",
+        "Age": "7",
         "cf-cache-status": "HIT",
         "Content-Encoding": "gzip",
-        "CF-RAY": "a666dfc16c7a7205-SEA",
+        "CF-RAY": "a6a326b1ebe824e3-LAX",
         "alt-svc": "h3=\":443\"; ma=86400"
       }
     },
@@ -66,7 +66,7 @@
       "issuer": "SSL Corporation",
       "subject": "example.com",
       "expiry_date": "2027-02-22",
-      "days_remaining": 77,
+      "days_remaining": 69,
       "san_count": 2,
       "sans": [
         "example.com",
@@ -121,12 +121,12 @@
     },
     "dns": {
       "A": [
-        "172.66.147.243",
-        "104.20.23.154"
+        "104.20.23.154",
+        "172.66.147.243"
       ],
       "AAAA": [
-        "2606:4700:10::ac42:93f3",
-        "2606:4700:10::6814:179a"
+        "2606:4700:10::6814:179a",
+        "2606:4700:10::ac42:93f3"
       ],
       "MX": [
         "0 ."
@@ -141,12 +141,12 @@
       ],
       "CNAME": [],
       "ip_addresses": [
-        "172.66.147.243",
-        "104.20.23.154"
+        "104.20.23.154",
+        "172.66.147.243"
       ],
       "ipv6_addresses": [
-        "2606:4700:10::ac42:93f3",
-        "2606:4700:10::6814:179a"
+        "2606:4700:10::6814:179a",
+        "2606:4700:10::ac42:93f3"
       ],
       "nameservers": [
         "hera.ns.cloudflare.com.",
