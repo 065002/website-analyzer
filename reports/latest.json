@@ -3,14 +3,14 @@
     "meta": {
       "analysed_url": "https://example.com",
       "domain": "example.com",
-      "timestamp": "2026-12-15T05:47:00.695368Z",
+      "timestamp": "2026-12-21T18:18:33.857791Z",
       "overall_score": 20
     },
     "seo": {
       "url": "https://example.com",
       "final_url": "https://example.com/",
       "status_code": 200,
-      "load_time_seconds": 0.061,
+      "load_time_seconds": 0.114,
       "page_size_kb": 0.56,
       "title": "Example Domain",
       "title_length": 14,
@@ -47,17 +47,17 @@
       "powered_by": null,
       "content_type": "text/html; charset=utf-8",
       "raw_headers": {
-        "Date": "Tue, 15 Dec 2026 05:47:00 GMT",
+        "Date": "Mon, 21 Dec 2026 18:18:34 GMT",
         "Content-Type": "text/html; charset=utf-8",
         "Transfer-Encoding": "chunked",
         "Connection": "keep-alive",
         "Server": "cloudflare",
-        "last-modified": "Sat, 12 Dec 2026 13:58:34 GMT",
+        "last-modified": "Fri, 18 Dec 2026 04:09:45 GMT",
         "allow": "GET, HEAD",
-        "Age": "7",
+        "Age": "8637",
         "cf-cache-status": "HIT",
         "Content-Encoding": "gzip",
-        "CF-RAY": "a6a326b1ebe824e3-LAX",
+        "CF-RAY": "a6d8e3dadc32710f-PIT",
         "alt-svc": "h3=\":443\"; ma=86400"
       }
     },
@@ -66,7 +66,7 @@
       "issuer": "SSL Corporation",
       "subject": "example.com",
       "expiry_date": "2027-02-22",
-      "days_remaining": 69,
+      "days_remaining": 63,
       "san_count": 2,
       "sans": [
         "example.com",
