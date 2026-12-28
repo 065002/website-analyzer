@@ -3,14 +3,14 @@
     "meta": {
       "analysed_url": "https://example.com",
       "domain": "example.com",
-      "timestamp": "2026-12-21T18:18:33.857791Z",
+      "timestamp": "2026-12-28T19:31:26.894897Z",
       "overall_score": 20
     },
     "seo": {
       "url": "https://example.com",
       "final_url": "https://example.com/",
       "status_code": 200,
-      "load_time_seconds": 0.114,
+      "load_time_seconds": 0.041,
       "page_size_kb": 0.56,
       "title": "Example Domain",
       "title_length": 14,
@@ -47,17 +47,17 @@
       "powered_by": null,
       "content_type": "text/html; charset=utf-8",
       "raw_headers": {
-        "Date": "Mon, 21 Dec 2026 18:18:34 GMT",
+        "Date": "Mon, 28 Dec 2026 19:31:26 GMT",
         "Content-Type": "text/html; charset=utf-8",
         "Transfer-Encoding": "chunked",
         "Connection": "keep-alive",
         "Server": "cloudflare",
-        "last-modified": "Fri, 18 Dec 2026 04:09:45 GMT",
+        "last-modified": "Wed, 23 Dec 2026 16:49:07 GMT",
         "allow": "GET, HEAD",
-        "Age": "8637",
+        "Age": "10485",
         "cf-cache-status": "HIT",
         "Content-Encoding": "gzip",
-        "CF-RAY": "a6d8e3dadc32710f-PIT",
+        "CF-RAY": "a712fc3d8ab9ae56-SEA",
         "alt-svc": "h3=\":443\"; ma=86400"
       }
     },
@@ -66,7 +66,7 @@
       "issuer": "SSL Corporation",
       "subject": "example.com",
       "expiry_date": "2027-02-22",
-      "days_remaining": 63,
+      "days_remaining": 56,
       "san_count": 2,
       "sans": [
         "example.com",
@@ -125,8 +125,8 @@
         "172.66.147.243"
       ],
       "AAAA": [
-        "2606:4700:10::6814:179a",
-        "2606:4700:10::ac42:93f3"
+        "2606:4700:10::ac42:93f3",
+        "2606:4700:10::6814:179a"
       ],
       "MX": [
         "0 ."
@@ -145,8 +145,8 @@
         "172.66.147.243"
       ],
       "ipv6_addresses": [
-        "2606:4700:10::6814:179a",
-        "2606:4700:10::ac42:93f3"
+        "2606:4700:10::ac42:93f3",
+        "2606:4700:10::6814:179a"
       ],
       "nameservers": [
         "hera.ns.cloudflare.com.",
